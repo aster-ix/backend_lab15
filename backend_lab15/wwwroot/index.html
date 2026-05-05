@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>состояния</title>
+</head>
+<body>
+
+    <h1>состояния</h1>
+
+    <div class="grid">
+
+
+        <div class="card">
+            <h2>1. Cookie (серверные)</h2>
+
+            <div class="row">
+                <input id="cookieInput" placeholder="имя" />
+                <button onclick="setCookie()">сохранить</button>
+                <button onclick="getCookie()">прочитать</button>
+                <button class="del" onclick="deleteCookie()">удалить</button>
+            </div>
+            <pre id="cookieResult">—</pre>
+        </div>
+
+
+        <div class="card">
+            <h2>2. Session (серверная)</h2>
+
+            <div class="row">
+                <input id="sessionInput" placeholder="данные" />
+                <button onclick="setSession()">сохранить</button>
+                <button onclick="getSession()">прочитать</button>
+                <button class="del" onclick="clearSession()">очистить</button>
+            </div>
+            <pre id="sessionResult">—</pre>
+        </div>
+
+
+        <div class="card">
+            <h2>3. localStorage (клиентский)</h2>
+
+            <div class="row">
+                <input id="localInput" placeholder="данные" />
+                <button onclick="setLocal()">сохранить</button>
+                <button onclick="getLocal()">прочитать</button>
+                <button class="del" onclick="clearLocal()">удалить</button>
+            </div>
+            <pre id="localResult">—</pre>
+        </div>
+
+
+        <div class="card">
+            <h2>4. sessionStorage (клиентский)</h2>
+
+            <div class="row">
+                <input id="sessionStorInput" placeholder="данные" />
+                <button onclick="setSessionStor()">сохранить</button>
+                <button onclick="getSessionStor()">прочитать</button>
+                <button class="del" onclick="clearSessionStor()">удалить</button>
+            </div>
+            <pre id="sessionStorResult">—</pre>
+        </div>
+
+    </div>
+
+
+    <script src="/js/main.js"></script>
+
+</body>
+</html>
